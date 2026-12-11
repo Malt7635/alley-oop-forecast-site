@@ -1,485 +1,9 @@
 {
-  "generated_at": "2026-12-11T02:32:14.415714+00:00",
+  "generated_at": "2026-12-11T03:33:22.340085+00:00",
   "model_version": "EXP-008",
   "training_cutoff_date": "2026-12-08",
   "horizon_days": 7,
   "games": [
-    {
-      "game_id": 401937116,
-      "tip_utc": "2026-12-11T03:00:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 16,
-        "name": "Minnesota Timberwolves",
-        "abbreviation": "MIN",
-        "expected": 0.6588741353513953,
-        "probabilities": {
-          "1": 0.4943089430894312,
-          "2": 0.17721518987341772,
-          "3": 0.04782082324455206,
-          "4": 0.014298892988929892
-        }
-      },
-      "home": {
-        "id": 23,
-        "name": "Sacramento Kings",
-        "abbreviation": "SAC",
-        "expected": 0.35707973335334836,
-        "probabilities": {
-          "1": 0.26421404682274247,
-          "2": 0.05471698113207547,
-          "3": 0.008658008658008658,
-          "4": 0.0
-        }
-      },
-      "total": {
-        "expected": 1.0159538687047436,
-        "probabilities": {
-          "1": 0.6210131332082551,
-          "2": 0.28187919463087246,
-          "3": 0.12553495007132667,
-          "4": 0.05025125628140704,
-          "5": 0.011844331641285956
-        },
-        "distribution": [
-          0.37898686679174487,
-          0.33913393857738267,
-          0.1563442445595458,
-          0.07528369378991964,
-          0.03840692464012108,
-          0.011844331641285956
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.6285344808945489
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.4538311787330843
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.4814832855883514
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.4022018613553069
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.5641828473192954
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.584557622229684
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.4524671161470788
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.4486589809562078
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.36391990064563995
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.5273063336144368
-          }
-        ],
-        "scenario_range": {
-          "min": 0.36391990064563995,
-          "max": 0.6285344808945489
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
-    {
-      "game_id": 401937115,
-      "tip_utc": "2026-12-11T03:00:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 26,
-        "name": "Utah Jazz",
-        "abbreviation": "UTAH",
-        "expected": 1.0418755229329706,
-        "probabilities": {
-          "1": 0.6570915619389589,
-          "2": 0.3098106712564544,
-          "3": 0.09289340101522843,
-          "4": 0.022172949002217297
-        }
-      },
-      "home": {
-        "id": 13,
-        "name": "Los Angeles Lakers",
-        "abbreviation": "LAL",
-        "expected": 1.0324327957675905,
-        "probabilities": {
-          "1": 0.6570915619389589,
-          "2": 0.3098106712564544,
-          "3": 0.09289340101522843,
-          "4": 0.033426183844011144
-        }
-      },
-      "total": {
-        "expected": 2.0743083187005613,
-        "probabilities": {
-          "1": 0.8582995951417004,
-          "2": 0.6108786610878661,
-          "3": 0.3702422145328719,
-          "4": 0.2140221402214022,
-          "5": 0.09565217391304348
-        },
-        "distribution": [
-          0.1417004048582996,
-          0.24742093405383425,
-          0.24063644655499422,
-          0.15622007431146973,
-          0.11836996630835872,
-          0.09565217391304348
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.8365783144353841
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.6782383849863964
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7456079239800999
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.6275077552063415
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7917708615102486
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.8257285839231457
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.7001479798339219
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7372766035840932
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.6126959653960861
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7820928035149047
-          }
-        ],
-        "scenario_range": {
-          "min": 0.6126959653960861,
-          "max": 0.8365783144353841
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
-    {
-      "game_id": 401937114,
-      "tip_utc": "2026-12-11T03:00:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 7,
-        "name": "Denver Nuggets",
-        "abbreviation": "DEN",
-        "expected": 0.6184463909797501,
-        "probabilities": {
-          "1": 0.4368029739776952,
-          "2": 0.17721518987341772,
-          "3": 0.04782082324455206,
-          "4": 0.014298892988929892
-        }
-      },
-      "home": {
-        "id": 9,
-        "name": "Golden State Warriors",
-        "abbreviation": "GS",
-        "expected": 1.1355594954354415,
-        "probabilities": {
-          "1": 0.6772727272727272,
-          "2": 0.35638297872340424,
-          "3": 0.14741035856573706,
-          "4": 0.064
-        }
-      },
-      "total": {
-        "expected": 1.7540058864151917,
-        "probabilities": {
-          "1": 0.8128491620111732,
-          "2": 0.5261437908496732,
-          "3": 0.28535353535353536,
-          "4": 0.12878787878787878,
-          "5": 0.054945054945054944
-        },
-        "distribution": [
-          0.1871508379888268,
-          0.28670537116149997,
-          0.24079025549613786,
-          0.15656565656565657,
-          0.07384282384282384,
-          0.054945054945054944
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.7915681571446255
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.6246167851603908
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7273320772597507
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.5870197245365771
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7448140781483832
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.7745460859735958
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.6417558722341339
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7160636533526976
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.5700414543830936
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7301777337495476
-          }
-        ],
-        "scenario_range": {
-          "min": 0.5700414543830936,
-          "max": 0.7915681571446255
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
-    {
-      "game_id": 401937117,
-      "tip_utc": "2026-12-11T03:30:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 10,
-        "name": "Houston Rockets",
-        "abbreviation": "HOU",
-        "expected": 0.9012560989497108,
-        "probabilities": {
-          "1": 0.6430594900849856,
-          "2": 0.27974568574023617,
-          "3": 0.09289340101522843,
-          "4": 0.022172949002217297
-        }
-      },
-      "home": {
-        "id": 12,
-        "name": "LA Clippers",
-        "abbreviation": "LAC",
-        "expected": 1.0555807455791524,
-        "probabilities": {
-          "1": 0.6772727272727272,
-          "2": 0.3098106712564544,
-          "3": 0.09289340101522843,
-          "4": 0.022172949002217297
-        }
-      },
-      "total": {
-        "expected": 1.9568368445288633,
-        "probabilities": {
-          "1": 0.8582995951417004,
-          "2": 0.6108786610878661,
-          "3": 0.3702422145328719,
-          "4": 0.18461538461538463,
-          "5": 0.054945054945054944
-        },
-        "distribution": [
-          0.1417004048582996,
-          0.24742093405383425,
-          0.24063644655499422,
-          0.1856268299174873,
-          0.12967032967032968,
-          0.054945054945054944
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.8212825529098415
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.6594278818284591
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7372260296412647
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.612402821189283
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7754312531715946
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.8084188558767438
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.6798629961866066
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7277886230087824
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.596689448470051
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7640952605508298
-          }
-        ],
-        "scenario_range": {
-          "min": 0.596689448470051,
-          "max": 0.8212825529098415
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
     {
       "game_id": 401909456,
       "tip_utc": "2026-12-12T01:00:00+00:00",
@@ -488,7 +12,7 @@
         "id": 24,
         "name": "San Antonio Spurs",
         "abbreviation": "SA",
-        "expected": 2.0516098227505126,
+        "expected": 2.0516098227505175,
         "probabilities": {
           "1": 0.8548387096774194,
           "2": 0.6464646464646465,
@@ -500,7 +24,7 @@
         "id": 2,
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "expected": 1.0063106684370098,
+        "expected": 1.0063106684370084,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -509,7 +33,7 @@
         }
       },
       "total": {
-        "expected": 3.0579204911875224,
+        "expected": 3.057920491187526,
         "probabilities": {
           "1": 1.0,
           "2": 0.875,
@@ -540,64 +64,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9229607792605851
+            "probability": 0.9229607792605853
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.8007003656155449
+            "probability": 0.8007003656155453
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.82093535977713
+            "probability": 0.8209353597771301
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7387240145879413
+            "probability": 0.7387240145879417
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8905899087933253
+            "probability": 0.8905899087933256
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9213709455204213
+            "probability": 0.9213709455204215
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.827079495031729
+            "probability": 0.8270794950317293
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.8198028393294619
+            "probability": 0.8198028393294621
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7308636342242251
+            "probability": 0.7308636342242254
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8891350703330487
+            "probability": 0.889135070333049
           }
         ],
         "scenario_range": {
-          "min": 0.7308636342242251,
-          "max": 0.9229607792605851
+          "min": 0.7308636342242254,
+          "max": 0.9229607792605853
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910090,
@@ -607,7 +131,7 @@
         "id": 15,
         "name": "Milwaukee Bucks",
         "abbreviation": "MIL",
-        "expected": 0.8851417936970178,
+        "expected": 0.8851417936970181,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -619,7 +143,7 @@
         "id": 29,
         "name": "Memphis Grizzlies",
         "abbreviation": "MEM",
-        "expected": 0.5209753270028797,
+        "expected": 0.5209753270028789,
         "probabilities": {
           "1": 0.421875,
           "2": 0.12142857142857143,
@@ -628,7 +152,7 @@
         }
       },
       "total": {
-        "expected": 1.4061171206998977,
+        "expected": 1.4061171206998968,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -659,64 +183,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7251584000169036
+            "probability": 0.7251584000169033
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5498739858581217
+            "probability": 0.5498739858581216
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5847483428564506
+            "probability": 0.5847483428564503
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.49228143646544653
+            "probability": 0.4922814364654464
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6662059665143869
+            "probability": 0.6662059665143867
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6979528316540786
+            "probability": 0.6979528316540784
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5609397873655266
+            "probability": 0.5609397873655264
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5631147035676385
+            "probability": 0.5631147035676383
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4635008670813612
+            "probability": 0.46350086708136085
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6426594291369778
+            "probability": 0.6426594291369776
           }
         ],
         "scenario_range": {
-          "min": 0.4635008670813612,
-          "max": 0.7251584000169036
+          "min": 0.46350086708136085,
+          "max": 0.7251584000169033
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910091,
@@ -726,7 +250,7 @@
         "id": 30,
         "name": "Charlotte Hornets",
         "abbreviation": "CHA",
-        "expected": 0.6219640805081685,
+        "expected": 0.6219640805081695,
         "probabilities": {
           "1": 0.4625550660792952,
           "2": 0.17721518987341772,
@@ -738,7 +262,7 @@
         "id": 27,
         "name": "Washington Wizards",
         "abbreviation": "WSH",
-        "expected": 1.770093500587751,
+        "expected": 1.7700935005877632,
         "probabilities": {
           "1": 0.8548387096774194,
           "2": 0.6464646464646465,
@@ -747,7 +271,7 @@
         }
       },
       "total": {
-        "expected": 2.3920575810959193,
+        "expected": 2.3920575810959326,
         "probabilities": {
           "1": 0.9259259259259259,
           "2": 0.7837837837837838,
@@ -778,64 +302,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8734401308022114
+            "probability": 0.8734401308022127
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.7283474673507525
+            "probability": 0.7283474673507544
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.8406823211743163
+            "probability": 0.840682321174318
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6985332901082048
+            "probability": 0.6985332901082066
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8389354780200207
+            "probability": 0.8389354780200222
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8669957190678927
+            "probability": 0.8669957190678942
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.7516044960044848
+            "probability": 0.7516044960044865
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.8370556241740712
+            "probability": 0.837055624174073
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6917752684121101
+            "probability": 0.6917752684121121
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.833393827868809
+            "probability": 0.8333938278688107
           }
         ],
         "scenario_range": {
-          "min": 0.6917752684121101,
-          "max": 0.8734401308022114
+          "min": 0.6917752684121121,
+          "max": 0.8734401308022127
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910092,
@@ -845,7 +369,7 @@
         "id": 19,
         "name": "Orlando Magic",
         "abbreviation": "ORL",
-        "expected": 1.1439747554634694,
+        "expected": 1.1439747554634692,
         "probabilities": {
           "1": 0.6824324324324325,
           "2": 0.35638297872340424,
@@ -857,7 +381,7 @@
         "id": 20,
         "name": "Philadelphia 76ers",
         "abbreviation": "PHI",
-        "expected": 0.3799320336010712,
+        "expected": 0.3799320336010715,
         "probabilities": {
           "1": 0.26421404682274247,
           "2": 0.05471698113207547,
@@ -902,12 +426,12 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5738227004191851
+            "probability": 0.5738227004191854
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5748791630297866
+            "probability": 0.5748791630297867
           },
           {
             "parameter_set": "arena_freeze",
@@ -937,16 +461,16 @@
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.47575635952927164
+            "probability": 0.47575635952927176
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6673689583150847
+            "probability": 0.6673689583150846
           }
         ],
         "scenario_range": {
-          "min": 0.47575635952927164,
+          "min": 0.47575635952927176,
           "max": 0.7482381574660293
         },
         "market_comparison_enabled": false
@@ -954,7 +478,7 @@
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910093,
@@ -964,7 +488,7 @@
         "id": 9,
         "name": "Golden State Warriors",
         "abbreviation": "GS",
-        "expected": 0.9517865603817584,
+        "expected": 0.951786560381752,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -976,7 +500,7 @@
         "id": 5,
         "name": "Cleveland Cavaliers",
         "abbreviation": "CLE",
-        "expected": 0.9277241102353618,
+        "expected": 0.9277241102353638,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.27974568574023617,
@@ -985,7 +509,7 @@
         }
       },
       "total": {
-        "expected": 1.8795106706171203,
+        "expected": 1.8795106706171159,
         "probabilities": {
           "1": 0.8484848484848485,
           "2": 0.5783132530120482,
@@ -1016,64 +540,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8099790865957766
+            "probability": 0.8099790865957759
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6454616154415342
+            "probability": 0.6454616154415336
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7126699769111127
+            "probability": 0.7126699769111124
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5946565666796986
+            "probability": 0.5946565666796981
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7617560264363051
+            "probability": 0.7617560264363046
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7955823928741609
+            "probability": 0.7955823928741601
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6650967475789458
+            "probability": 0.665096747578945
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7016737561441013
+            "probability": 0.7016737561441011
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5768978818787192
+            "probability": 0.5768978818787186
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7490428238513476
+            "probability": 0.7490428238513467
           }
         ],
         "scenario_range": {
-          "min": 0.5768978818787192,
-          "max": 0.8099790865957766
+          "min": 0.5768978818787186,
+          "max": 0.8099790865957759
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910094,
@@ -1083,7 +607,7 @@
         "id": 18,
         "name": "New York Knicks",
         "abbreviation": "NY",
-        "expected": 0.41857439688613274,
+        "expected": 0.41857439688613307,
         "probabilities": {
           "1": 0.3333333333333333,
           "2": 0.07228915662650602,
@@ -1095,7 +619,7 @@
         "id": 14,
         "name": "Miami Heat",
         "abbreviation": "MIA",
-        "expected": 0.5442154768607464,
+        "expected": 0.5442154768607474,
         "probabilities": {
           "1": 0.4368029739776952,
           "2": 0.12142857142857143,
@@ -1104,7 +628,7 @@
         }
       },
       "total": {
-        "expected": 0.9627898737468792,
+        "expected": 0.9627898737468805,
         "probabilities": {
           "1": 0.6210131332082551,
           "2": 0.2676470588235294,
@@ -1135,64 +659,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.614344226527614
+            "probability": 0.6143442265276144
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.44153250015347245
+            "probability": 0.4415325001534728
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5161887891191905
+            "probability": 0.516188789119191
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4051690879808295
+            "probability": 0.40516908798082973
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.5542214710976034
+            "probability": 0.5542214710976038
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.5677120555648654
+            "probability": 0.5677120555648658
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.4373968705679646
+            "probability": 0.43739687056796506
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.4850124532037684
+            "probability": 0.48501245320376896
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.3689291274931482
+            "probability": 0.36892912749314855
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.5158032285548462
+            "probability": 0.5158032285548466
           }
         ],
         "scenario_range": {
-          "min": 0.3689291274931482,
-          "max": 0.614344226527614
+          "min": 0.36892912749314855,
+          "max": 0.6143442265276144
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910095,
@@ -1202,7 +726,7 @@
         "id": 16,
         "name": "Minnesota Timberwolves",
         "abbreviation": "MIN",
-        "expected": 0.6421033027547711,
+        "expected": 0.6421033027547702,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.17721518987341772,
@@ -1214,7 +738,7 @@
         "id": 21,
         "name": "Phoenix Suns",
         "abbreviation": "PHX",
-        "expected": 0.6574052859005934,
+        "expected": 0.6574052859005893,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.17721518987341772,
@@ -1223,7 +747,7 @@
         }
       },
       "total": {
-        "expected": 1.2995085886553646,
+        "expected": 1.2995085886553595,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -1254,64 +778,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7024949649542052
+            "probability": 0.702494964954204
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5271213270666424
+            "probability": 0.5271213270666413
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5951746513587646
+            "probability": 0.595174651358763
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4814705127890455
+            "probability": 0.4814705127890443
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6452158670706654
+            "probability": 0.6452158670706643
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6715146330032445
+            "probability": 0.6715146330032431
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5348186540686142
+            "probability": 0.5348186540686128
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5729886603738994
+            "probability": 0.5729886603738978
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4528753323973447
+            "probability": 0.45287533239734346
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6189413993908274
+            "probability": 0.6189413993908259
           }
         ],
         "scenario_range": {
-          "min": 0.4528753323973447,
-          "max": 0.7024949649542052
+          "min": 0.45287533239734346,
+          "max": 0.702494964954204
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910096,
@@ -1321,7 +845,7 @@
         "id": 7,
         "name": "Denver Nuggets",
         "abbreviation": "DEN",
-        "expected": 0.6412106552744404,
+        "expected": 0.6412106552744378,
         "probabilities": {
           "1": 0.4625550660792952,
           "2": 0.17721518987341772,
@@ -1333,7 +857,7 @@
         "id": 26,
         "name": "Utah Jazz",
         "abbreviation": "UTAH",
-        "expected": 1.1198464629141878,
+        "expected": 1.119846462914187,
         "probabilities": {
           "1": 0.6772727272727272,
           "2": 0.35638297872340424,
@@ -1342,7 +866,7 @@
         }
       },
       "total": {
-        "expected": 1.7610571181886283,
+        "expected": 1.7610571181886248,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.5261437908496732,
@@ -1373,64 +897,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7926340671174191
+            "probability": 0.7926340671174186
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6257902986557005
+            "probability": 0.6257902986556998
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7260034945864764
+            "probability": 0.726003494586476
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5872360505833103
+            "probability": 0.5872360505833097
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7457297820619592
+            "probability": 0.7457297820619586
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7757674601300375
+            "probability": 0.775767460130037
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6430891724541432
+            "probability": 0.6430891724541425
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7147252045632082
+            "probability": 0.7147252045632078
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5701720453562693
+            "probability": 0.5701720453562686
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7312013741596386
+            "probability": 0.7312013741596379
           }
         ],
         "scenario_range": {
-          "min": 0.5701720453562693,
-          "max": 0.7926340671174191
+          "min": 0.5701720453562686,
+          "max": 0.7926340671174186
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910097,
@@ -1440,7 +964,7 @@
         "id": 1,
         "name": "Atlanta Hawks",
         "abbreviation": "ATL",
-        "expected": 0.532685973919122,
+        "expected": 0.5326859739191216,
         "probabilities": {
           "1": 0.421875,
           "2": 0.13215859030837004,
@@ -1452,7 +976,7 @@
         "id": 22,
         "name": "Portland Trail Blazers",
         "abbreviation": "POR",
-        "expected": 1.257500614882789,
+        "expected": 1.2575006148827887,
         "probabilities": {
           "1": 0.7074829931972789,
           "2": 0.4100418410041841,
@@ -1461,7 +985,7 @@
         }
       },
       "total": {
-        "expected": 1.790186588801911,
+        "expected": 1.7901865888019104,
         "probabilities": {
           "1": 0.848,
           "2": 0.5641025641025641,
@@ -1502,46 +1026,46 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.746101178530807
+            "probability": 0.7461011785308069
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5988330353064573
+            "probability": 0.5988330353064572
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7527849744787449
+            "probability": 0.7527849744787448
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.78152366428363
+            "probability": 0.7815236642836298
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6495400950297615
+            "probability": 0.6495400950297614
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.735918805867169
+            "probability": 0.7359188058671688
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5834323141000839
+            "probability": 0.5834323141000838
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7389667593399077
+            "probability": 0.7389667593399076
           }
         ],
         "scenario_range": {
-          "min": 0.5834323141000839,
+          "min": 0.5834323141000838,
           "max": 0.7976779249348173
         },
         "market_comparison_enabled": false
@@ -1549,7 +1073,7 @@
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910098,
@@ -1559,7 +1083,7 @@
         "id": 2,
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "expected": 1.0068502267382071,
+        "expected": 1.0068502267382053,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -1571,7 +1095,7 @@
         "id": 17,
         "name": "Brooklyn Nets",
         "abbreviation": "BKN",
-        "expected": 0.39931506413011025,
+        "expected": 0.3993150641301106,
         "probabilities": {
           "1": 0.3333333333333333,
           "2": 0.05471698113207547,
@@ -1580,7 +1104,7 @@
         }
       },
       "total": {
-        "expected": 1.4061652908683173,
+        "expected": 1.406165290868316,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -1611,64 +1135,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7245995264083184
+            "probability": 0.724599526408318
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.548815445676798
+            "probability": 0.5488154456767975
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5600417251975283
+            "probability": 0.560041725197528
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4841966513878988
+            "probability": 0.48419665138789847
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.663541958570991
+            "probability": 0.6635419585709905
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6973171935420241
+            "probability": 0.6973171935420237
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5602031874144533
+            "probability": 0.5602031874144529
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5370201414511815
+            "probability": 0.5370201414511813
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.45372993430025155
+            "probability": 0.45372993430025144
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6397379450365148
+            "probability": 0.6397379450365144
           }
         ],
         "scenario_range": {
-          "min": 0.45372993430025155,
-          "max": 0.7245995264083184
+          "min": 0.45372993430025144,
+          "max": 0.724599526408318
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910099,
@@ -1678,7 +1202,7 @@
         "id": 28,
         "name": "Toronto Raptors",
         "abbreviation": "TOR",
-        "expected": 0.6550139064458343,
+        "expected": 0.6550139064458324,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.17721518987341772,
@@ -1690,7 +1214,7 @@
         "id": 25,
         "name": "Oklahoma City Thunder",
         "abbreviation": "OKC",
-        "expected": 0.9369877743350695,
+        "expected": 0.9369877743350753,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.3098106712564544,
@@ -1699,7 +1223,7 @@
         }
       },
       "total": {
-        "expected": 1.5920016807809039,
+        "expected": 1.5920016807809076,
         "probabilities": {
           "1": 0.7958333333333333,
           "2": 0.4979757085020243,
@@ -1730,64 +1254,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7632698152592284
+            "probability": 0.7632698152592291
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5921919454274001
+            "probability": 0.5921919454274007
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.681859633073028
+            "probability": 0.6818596330730292
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5504784984019837
+            "probability": 0.5504784984019846
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7124797051320542
+            "probability": 0.712479705132055
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7420491061631052
+            "probability": 0.7420491061631059
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6066432211021993
+            "probability": 0.6066432211022001
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6671731256592914
+            "probability": 0.6671731256592929
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5295139675433862
+            "probability": 0.5295139675433873
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6942719486907809
+            "probability": 0.6942719486907818
           }
         ],
         "scenario_range": {
-          "min": 0.5295139675433862,
-          "max": 0.7632698152592284
+          "min": 0.5295139675433873,
+          "max": 0.7632698152592291
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910100,
@@ -1797,7 +1321,7 @@
         "id": 8,
         "name": "Detroit Pistons",
         "abbreviation": "DET",
-        "expected": 0.8118914616192702,
+        "expected": 0.8118914616192721,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -1809,7 +1333,7 @@
         "id": 11,
         "name": "Indiana Pacers",
         "abbreviation": "IND",
-        "expected": 0.7423808190247854,
+        "expected": 0.7423808190247848,
         "probabilities": {
           "1": 0.5113636363636366,
           "2": 0.23588039867109634,
@@ -1818,7 +1342,7 @@
         }
       },
       "total": {
-        "expected": 1.5542722806440556,
+        "expected": 1.554272280644057,
         "probabilities": {
           "1": 0.7958333333333333,
           "2": 0.4979757085020243,
@@ -1849,37 +1373,37 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7555300638234204
+            "probability": 0.7555300638234207
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5830424043989137
+            "probability": 0.583042404398914
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6461352767905084
+            "probability": 0.6461352767905086
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5325856641634568
+            "probability": 0.5325856641634569
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.701487994531409
+            "probability": 0.7014879945314092
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7331357672225115
+            "probability": 0.7331357672225118
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5971476990712534
+            "probability": 0.5971476990712539
           },
           {
             "parameter_set": "arena_opening_week",
@@ -1889,24 +1413,24 @@
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5088369252249972
+            "probability": 0.5088369252249973
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6820921427220408
+            "probability": 0.682092142722041
           }
         ],
         "scenario_range": {
-          "min": 0.5088369252249972,
-          "max": 0.7555300638234204
+          "min": 0.5088369252249973,
+          "max": 0.7555300638234207
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910101,
@@ -1916,7 +1440,7 @@
         "id": 10,
         "name": "Houston Rockets",
         "abbreviation": "HOU",
-        "expected": 0.8488801678438385,
+        "expected": 0.8488801678438386,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -1928,7 +1452,7 @@
         "id": 4,
         "name": "Chicago Bulls",
         "abbreviation": "CHI",
-        "expected": 0.4657300255847418,
+        "expected": 0.46573002558474175,
         "probabilities": {
           "1": 0.4114754098360657,
           "2": 0.08108108108108109,
@@ -1968,7 +1492,7 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7049523404344712
+            "probability": 0.7049523404344713
           },
           {
             "parameter_set": "arena_freeze",
@@ -1978,7 +1502,7 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5590381927805946
+            "probability": 0.5590381927805947
           },
           {
             "parameter_set": "arena_freeze",
@@ -2003,7 +1527,7 @@
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5348967457639917
+            "probability": 0.5348967457639915
           },
           {
             "parameter_set": "arena_opening_week",
@@ -2018,14 +1542,14 @@
         ],
         "scenario_range": {
           "min": 0.4402487638080145,
-          "max": 0.7049523404344712
+          "max": 0.7049523404344713
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910102,
@@ -2035,7 +1559,7 @@
         "id": 12,
         "name": "LA Clippers",
         "abbreviation": "LAC",
-        "expected": 0.9679097754604943,
+        "expected": 0.9679097754604935,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -2047,7 +1571,7 @@
         "id": 24,
         "name": "San Antonio Spurs",
         "abbreviation": "SA",
-        "expected": 2.305969719826018,
+        "expected": 2.3059697198260225,
         "probabilities": {
           "1": 1.0,
           "2": 0.6464646464646465,
@@ -2056,7 +1580,7 @@
         }
       },
       "total": {
-        "expected": 3.2738794952865122,
+        "expected": 3.273879495286516,
         "probabilities": {
           "1": 1.0,
           "2": 0.875,
@@ -2087,64 +1611,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9361196494850211
+            "probability": 0.9361196494850214
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.8251049592727612
+            "probability": 0.8251049592727615
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.9108491008488503
+            "probability": 0.9108491008488506
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7960219255560426
+            "probability": 0.796021925556043
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.9128024367057574
+            "probability": 0.9128024367057577
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9354766694742989
+            "probability": 0.9354766694742991
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.8495396324422686
+            "probability": 0.8495396324422689
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.9110037303001377
+            "probability": 0.911003730300138
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7953195156198161
+            "probability": 0.7953195156198165
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.9124488704669549
+            "probability": 0.9124488704669552
           }
         ],
         "scenario_range": {
-          "min": 0.7953195156198161,
-          "max": 0.9361196494850211
+          "min": 0.7953195156198165,
+          "max": 0.9361196494850214
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910103,
@@ -2154,7 +1678,7 @@
         "id": 3,
         "name": "New Orleans Pelicans",
         "abbreviation": "NO",
-        "expected": 0.8266488176498209,
+        "expected": 0.8266488176498262,
         "probabilities": {
           "1": 0.5452586206896552,
           "2": 0.27974568574023617,
@@ -2166,7 +1690,7 @@
         "id": 23,
         "name": "Sacramento Kings",
         "abbreviation": "SAC",
-        "expected": 0.47140201992888875,
+        "expected": 0.47140201992888775,
         "probabilities": {
           "1": 0.3771186440677966,
           "2": 0.1169811320754717,
@@ -2175,7 +1699,7 @@
         }
       },
       "total": {
-        "expected": 1.2980508375787096,
+        "expected": 1.2980508375787139,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -2206,64 +1730,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7012197407045204
+            "probability": 0.7012197407045213
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5250656578162647
+            "probability": 0.5250656578162658
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5575253065090882
+            "probability": 0.5575253065090886
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.46849747831225874
+            "probability": 0.4684974783122594
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6405167343140797
+            "probability": 0.6405167343140807
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6700483446548778
+            "probability": 0.670048344654879
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.533224829960391
+            "probability": 0.5332248299603922
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5331017300035217
+            "probability": 0.5331017300035223
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.43724555870942194
+            "probability": 0.4372455587094227
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6137608685838596
+            "probability": 0.6137608685838607
           }
         ],
         "scenario_range": {
-          "min": 0.43724555870942194,
-          "max": 0.7012197407045204
+          "min": 0.4372455587094227,
+          "max": 0.7012197407045213
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910106,
@@ -2273,7 +1797,7 @@
         "id": 20,
         "name": "Philadelphia 76ers",
         "abbreviation": "PHI",
-        "expected": 0.3696483488681596,
+        "expected": 0.3696483488681599,
         "probabilities": {
           "1": 0.26421404682274247,
           "2": 0.05471698113207547,
@@ -2285,7 +1809,7 @@
         "id": 19,
         "name": "Orlando Magic",
         "abbreviation": "ORL",
-        "expected": 1.2046951201693274,
+        "expected": 1.2046951201693277,
         "probabilities": {
           "1": 0.7074829931972789,
           "2": 0.3865030674846626,
@@ -2294,7 +1818,7 @@
         }
       },
       "total": {
-        "expected": 1.5743434690374871,
+        "expected": 1.5743434690374876,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.4979757085020243,
@@ -2335,46 +1859,46 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.71802888541556
+            "probability": 0.7180288854155601
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5630541294688394
+            "probability": 0.5630541294688395
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7141933213154981
+            "probability": 0.7141933213154983
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7395649057546675
+            "probability": 0.7395649057546676
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6042203052268755
+            "probability": 0.6042203052268756
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7050167114359139
+            "probability": 0.705016711435914
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.544855066986884
+            "probability": 0.5448550669868841
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6960482328271556
+            "probability": 0.6960482328271558
           }
         ],
         "scenario_range": {
-          "min": 0.544855066986884,
+          "min": 0.5448550669868841,
           "max": 0.7611397772746566
         },
         "market_comparison_enabled": false
@@ -2382,7 +1906,7 @@
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910105,
@@ -2392,7 +1916,7 @@
         "id": 17,
         "name": "Brooklyn Nets",
         "abbreviation": "BKN",
-        "expected": 0.40048265188992777,
+        "expected": 0.40048265188992793,
         "probabilities": {
           "1": 0.3333333333333333,
           "2": 0.05471698113207547,
@@ -2404,7 +1928,7 @@
         "id": 8,
         "name": "Detroit Pistons",
         "abbreviation": "DET",
-        "expected": 0.8776373114098391,
+        "expected": 0.8776373114098412,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.27974568574023617,
@@ -2413,7 +1937,7 @@
         }
       },
       "total": {
-        "expected": 1.2781199632997668,
+        "expected": 1.278119963299769,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -2444,64 +1968,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6987171563791981
+            "probability": 0.6987171563791987
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5242125216270068
+            "probability": 0.5242125216270074
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6325061023124154
+            "probability": 0.6325061023124161
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.492167234001627
+            "probability": 0.49216723400162743
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6453635268099738
+            "probability": 0.6453635268099742
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.667069939477473
+            "probability": 0.6670699394774735
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5306626986229062
+            "probability": 0.5306626986229068
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6123007970431393
+            "probability": 0.6123007970431401
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4662265072622459
+            "probability": 0.46622650726224657
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6189669702206344
+            "probability": 0.6189669702206351
           }
         ],
         "scenario_range": {
-          "min": 0.4662265072622459,
-          "max": 0.6987171563791981
+          "min": 0.46622650726224657,
+          "max": 0.6987171563791987
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910104,
@@ -2511,7 +2035,7 @@
         "id": 28,
         "name": "Toronto Raptors",
         "abbreviation": "TOR",
-        "expected": 0.6472605295121848,
+        "expected": 0.6472605295121819,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.17721518987341772,
@@ -2523,7 +2047,7 @@
         "id": 30,
         "name": "Charlotte Hornets",
         "abbreviation": "CHA",
-        "expected": 0.7110982332896034,
+        "expected": 0.711098233289604,
         "probabilities": {
           "1": 0.5113636363636366,
           "2": 0.17721518987341772,
@@ -2532,7 +2056,7 @@
         }
       },
       "total": {
-        "expected": 1.3583587628017884,
+        "expected": 1.358358762801786,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -2563,64 +2087,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7158512166437606
+            "probability": 0.7158512166437601
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5409760543866657
+            "probability": 0.5409760543866653
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6138639288763561
+            "probability": 0.6138639288763559
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.49599038275415974
+            "probability": 0.4959903827541594
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6598517484050013
+            "probability": 0.6598517484050007
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6870941973772342
+            "probability": 0.6870941973772335
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5502375646027517
+            "probability": 0.5502375646027512
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5933737883706247
+            "probability": 0.5933737883706245
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4690364790223306
+            "probability": 0.46903647902233014
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6353970312646606
+            "probability": 0.63539703126466
           }
         ],
         "scenario_range": {
-          "min": 0.4690364790223306,
-          "max": 0.7158512166437606
+          "min": 0.46903647902233014,
+          "max": 0.7158512166437601
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910107,
@@ -2630,7 +2154,7 @@
         "id": 27,
         "name": "Washington Wizards",
         "abbreviation": "WSH",
-        "expected": 1.7718507919353739,
+        "expected": 1.7718507919353867,
         "probabilities": {
           "1": 0.8548387096774194,
           "2": 0.6464646464646465,
@@ -2642,7 +2166,7 @@
         "id": 2,
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "expected": 1.0781216719939546,
+        "expected": 1.078121671993953,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.32558139534883723,
@@ -2651,7 +2175,7 @@
         }
       },
       "total": {
-        "expected": 2.8499724639293285,
+        "expected": 2.8499724639293396,
         "probabilities": {
           "1": 1.0,
           "2": 0.8333333333333334,
@@ -2682,64 +2206,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9097869489966429
+            "probability": 0.9097869489966437
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.7797454899779801
+            "probability": 0.7797454899779812
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.813117540351263
+            "probability": 0.8131175403512637
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7207981727427925
+            "probability": 0.7207981727427937
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8751882963033074
+            "probability": 0.8751882963033083
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9070713373799003
+            "probability": 0.9070713373799012
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.8059186266741228
+            "probability": 0.8059186266741241
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.8109247358884548
+            "probability": 0.8109247358884555
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7121824376676502
+            "probability": 0.7121824376676513
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8726777197007065
+            "probability": 0.8726777197007075
           }
         ],
         "scenario_range": {
-          "min": 0.7121824376676502,
-          "max": 0.9097869489966429
+          "min": 0.7121824376676513,
+          "max": 0.9097869489966437
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910110,
@@ -2749,7 +2273,7 @@
         "id": 9,
         "name": "Golden State Warriors",
         "abbreviation": "GS",
-        "expected": 1.0596617499301804,
+        "expected": 1.0596617499301737,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -2761,7 +2285,7 @@
         "id": 29,
         "name": "Memphis Grizzlies",
         "abbreviation": "MEM",
-        "expected": 0.6139168374773966,
+        "expected": 0.6139168374773947,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.15625,
@@ -2770,7 +2294,7 @@
         }
       },
       "total": {
-        "expected": 1.6735785874075768,
+        "expected": 1.6735785874075684,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.5261437908496732,
@@ -2801,64 +2325,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7763668683741891
+            "probability": 0.7763668683741876
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6056149365181424
+            "probability": 0.6056149365181407
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6400859779362043
+            "probability": 0.6400859779362027
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5449128609430085
+            "probability": 0.5449128609430071
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.721624074199972
+            "probability": 0.7216240741999704
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7571580991717389
+            "probability": 0.7571580991717373
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6225051373253847
+            "probability": 0.6225051373253829
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6240625249620972
+            "probability": 0.6240625249620957
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5212241455863682
+            "probability": 0.5212241455863664
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.704633730045624
+            "probability": 0.7046337300456222
           }
         ],
         "scenario_range": {
-          "min": 0.5212241455863682,
-          "max": 0.7763668683741891
+          "min": 0.5212241455863664,
+          "max": 0.7763668683741876
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910109,
@@ -2868,7 +2392,7 @@
         "id": 15,
         "name": "Milwaukee Bucks",
         "abbreviation": "MIL",
-        "expected": 0.9108662216763243,
+        "expected": 0.9108662216763241,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -2880,7 +2404,7 @@
         "id": 6,
         "name": "Dallas Mavericks",
         "abbreviation": "DAL",
-        "expected": 0.8380929083394396,
+        "expected": 0.8380929083394428,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -2889,7 +2413,7 @@
         }
       },
       "total": {
-        "expected": 1.7489591300157639,
+        "expected": 1.748959130015767,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.5261437908496732,
@@ -2920,64 +2444,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7897011118667616
+            "probability": 0.7897011118667621
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6215029410341681
+            "probability": 0.6215029410341688
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6853452336673593
+            "probability": 0.6853452336673601
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5699474079490527
+            "probability": 0.5699474079490534
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7389226130491173
+            "probability": 0.738922613049118
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7724347451923457
+            "probability": 0.7724347451923462
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6392427152003711
+            "probability": 0.6392427152003718
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6721224684974092
+            "probability": 0.6721224684974101
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5497738223137072
+            "probability": 0.549773822313708
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7237712216148773
+            "probability": 0.723771221614878
           }
         ],
         "scenario_range": {
-          "min": 0.5497738223137072,
-          "max": 0.7897011118667616
+          "min": 0.549773822313708,
+          "max": 0.7897011118667621
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910108,
@@ -2987,7 +2511,7 @@
         "id": 14,
         "name": "Miami Heat",
         "abbreviation": "MIA",
-        "expected": 0.596133556843209,
+        "expected": 0.5961335568432097,
         "probabilities": {
           "1": 0.4368029739776952,
           "2": 0.15625,
@@ -3008,7 +2532,7 @@
         }
       },
       "total": {
-        "expected": 1.0128308637976957,
+        "expected": 1.0128308637976964,
         "probabilities": {
           "1": 0.6210131332082551,
           "2": 0.28187919463087246,
@@ -3039,64 +2563,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6280231413067385
+            "probability": 0.6280231413067388
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.4536345650648691
+            "probability": 0.4536345650648693
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.4953847514289874
+            "probability": 0.4953847514289875
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4061423611590863
+            "probability": 0.40614236115908653
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.5649936802290774
+            "probability": 0.5649936802290775
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.5839426803058247
+            "probability": 0.583942680305825
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.45196631258898656
+            "probability": 0.4519663125889868
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.46345380948868264
+            "probability": 0.46345380948868276
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.36878957096554765
+            "probability": 0.3687895709655479
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.5281824502392729
+            "probability": 0.5281824502392731
           }
         ],
         "scenario_range": {
-          "min": 0.36878957096554765,
-          "max": 0.6280231413067385
+          "min": 0.3687895709655479,
+          "max": 0.6280231413067388
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910111,
@@ -3106,7 +2630,7 @@
         "id": 18,
         "name": "New York Knicks",
         "abbreviation": "NY",
-        "expected": 0.5001905762454412,
+        "expected": 0.5001905762454417,
         "probabilities": {
           "1": 0.4114754098360657,
           "2": 0.12142857142857143,
@@ -3118,7 +2642,7 @@
         "id": 10,
         "name": "Houston Rockets",
         "abbreviation": "HOU",
-        "expected": 0.8236689177478377,
+        "expected": 0.8236689177478382,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -3127,7 +2651,7 @@
         }
       },
       "total": {
-        "expected": 1.3238594939932788,
+        "expected": 1.32385949399328,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -3158,183 +2682,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7088099272118955
+            "probability": 0.7088099272118957
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5342143065762284
+            "probability": 0.5342143065762287
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6292799618072817
+            "probability": 0.629279961807282
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4970358503022383
+            "probability": 0.4970358503022385
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6546258092568016
+            "probability": 0.6546258092568018
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6788682229997982
+            "probability": 0.6788682229997985
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5421859382477078
+            "probability": 0.542185938247708
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6093313108453523
+            "probability": 0.6093313108453526
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.47105772757624675
+            "probability": 0.471057727576247
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6294429733351086
+            "probability": 0.6294429733351088
           }
         ],
         "scenario_range": {
-          "min": 0.47105772757624675,
-          "max": 0.7088099272118955
+          "min": 0.471057727576247,
+          "max": 0.7088099272118957
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
-    {
-      "game_id": 401910113,
-      "tip_utc": "2026-12-15T02:00:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 16,
-        "name": "Minnesota Timberwolves",
-        "abbreviation": "MIN",
-        "expected": 0.7168769456796796,
-        "probabilities": {
-          "1": 0.5043988269794721,
-          "2": 0.23588039867109634,
-          "3": 0.09289340101522843,
-          "4": 0.022172949002217297
-        }
-      },
-      "home": {
-        "id": 26,
-        "name": "Utah Jazz",
-        "abbreviation": "UTAH",
-        "expected": 0.9650499023527483,
-        "probabilities": {
-          "1": 0.6570915619389589,
-          "2": 0.27974568574023617,
-          "3": 0.09289340101522843,
-          "4": 0.022172949002217297
-        }
-      },
-      "total": {
-        "expected": 1.681926848032428,
-        "probabilities": {
-          "1": 0.8128491620111732,
-          "2": 0.5261437908496732,
-          "3": 0.25675675675675685,
-          "4": 0.1188118811881188,
-          "5": 0.051587301587301584
-        },
-        "distribution": [
-          0.1871508379888268,
-          0.28670537116149997,
-          0.26938703409291637,
-          0.13794487556863805,
-          0.06722457960081722,
-          0.051587301587301584
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.779113007968031
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.6098969719607619
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.6963361825701939
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.5665385565914536
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.729448717809834
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.7602799164838493
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.6261083420099286
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.6830872635585601
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.5469660654307996
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.7131757223096266
-          }
-        ],
-        "scenario_range": {
-          "min": 0.5469660654307996,
-          "max": 0.779113007968031
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910112,
@@ -3356,7 +2761,7 @@
         "id": 21,
         "name": "Phoenix Suns",
         "abbreviation": "PHX",
-        "expected": 0.708527575418115,
+        "expected": 0.7085275754181097,
         "probabilities": {
           "1": 0.5043988269794721,
           "2": 0.17721518987341772,
@@ -3365,7 +2770,7 @@
         }
       },
       "total": {
-        "expected": 1.2579017520248874,
+        "expected": 1.2579017520248823,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -3396,64 +2801,183 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6931400972900692
+            "probability": 0.6931400972900679
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.517912661244033
+            "probability": 0.5179126612440317
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5987678004316321
+            "probability": 0.5987678004316304
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4770447547997828
+            "probability": 0.4770447547997815
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6366196830490618
+            "probability": 0.6366196830490604
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6605667093834715
+            "probability": 0.6605667093834702
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5241934151670629
+            "probability": 0.5241934151670613
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.576352583435771
+            "probability": 0.576352583435769
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.448497713371912
+            "probability": 0.44849771337191047
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.609207572958611
+            "probability": 0.6092075729586094
           }
         ],
         "scenario_range": {
-          "min": 0.448497713371912,
-          "max": 0.6931400972900692
+          "min": 0.44849771337191047,
+          "max": 0.6931400972900679
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
+    },
+    {
+      "game_id": 401910113,
+      "tip_utc": "2026-12-15T02:00:00+00:00",
+      "broadcast_crew": null,
+      "away": {
+        "id": 16,
+        "name": "Minnesota Timberwolves",
+        "abbreviation": "MIN",
+        "expected": 0.7168769456796781,
+        "probabilities": {
+          "1": 0.5043988269794721,
+          "2": 0.23588039867109634,
+          "3": 0.09289340101522843,
+          "4": 0.022172949002217297
+        }
+      },
+      "home": {
+        "id": 26,
+        "name": "Utah Jazz",
+        "abbreviation": "UTAH",
+        "expected": 0.9650499023527483,
+        "probabilities": {
+          "1": 0.6570915619389589,
+          "2": 0.27974568574023617,
+          "3": 0.09289340101522843,
+          "4": 0.022172949002217297
+        }
+      },
+      "total": {
+        "expected": 1.6819268480324263,
+        "probabilities": {
+          "1": 0.8128491620111732,
+          "2": 0.5261437908496732,
+          "3": 0.25675675675675685,
+          "4": 0.1188118811881188,
+          "5": 0.051587301587301584
+        },
+        "distribution": [
+          0.1871508379888268,
+          0.28670537116149997,
+          0.26938703409291637,
+          0.13794487556863805,
+          0.06722457960081722,
+          0.051587301587301584
+        ]
+      },
+      "broadcast_mention": {
+        "target": "broadcast_phrase_mention",
+        "phrase": "alley-oop",
+        "version": "ARENA-MENTION-RECOVERY-1",
+        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
+        "validation_status": "unvalidated_heuristic",
+        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
+        "status": "experimental_scenarios_only",
+        "probability": null,
+        "booth_status": "No source-documented booth assignment",
+        "scenarios": [
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "national_neutral_tier1",
+            "probability": 0.7791130079680306
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "national_color_heavy",
+            "probability": 0.6098969719607616
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_extreme_homer",
+            "probability": 0.6963361825701938
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_catchphrase_stylist",
+            "probability": 0.5665385565914534
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_balanced_traditional",
+            "probability": 0.7294487178098337
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "national_neutral_tier1",
+            "probability": 0.7602799164838491
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "national_color_heavy",
+            "probability": 0.6261083420099283
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_extreme_homer",
+            "probability": 0.68308726355856
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_catchphrase_stylist",
+            "probability": 0.5469660654307993
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_balanced_traditional",
+            "probability": 0.7131757223096262
+          }
+        ],
+        "scenario_range": {
+          "min": 0.5469660654307993,
+          "max": 0.7791130079680306
+        },
+        "market_comparison_enabled": false
+      },
+      "model_version": "EXP-008",
+      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
+      "training_cutoff_date": "2026-12-08",
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910114,
@@ -3463,7 +2987,7 @@
         "id": 3,
         "name": "New Orleans Pelicans",
         "abbreviation": "NO",
-        "expected": 0.8927754940362657,
+        "expected": 0.8927754940362713,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -3475,7 +2999,7 @@
         "id": 13,
         "name": "Los Angeles Lakers",
         "abbreviation": "LAL",
-        "expected": 1.1035758644333604,
+        "expected": 1.1035758644333629,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.35638297872340424,
@@ -3484,7 +3008,7 @@
         }
       },
       "total": {
-        "expected": 1.9963513584696262,
+        "expected": 1.9963513584696342,
         "probabilities": {
           "1": 0.8484848484848485,
           "2": 0.6108786610878661,
@@ -3515,64 +3039,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8267455140570878
+            "probability": 0.826745514057089
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6662381637194423
+            "probability": 0.6662381637194437
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7468752653581582
+            "probability": 0.7468752653581592
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6203142439441385
+            "probability": 0.6203142439441397
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7818654920817425
+            "probability": 0.7818654920817438
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8146073917013279
+            "probability": 0.8146073917013291
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6870795572809397
+            "probability": 0.6870795572809412
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7380804313955016
+            "probability": 0.7380804313955027
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6054281862320732
+            "probability": 0.6054281862320744
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7711686640509043
+            "probability": 0.7711686640509057
           }
         ],
         "scenario_range": {
-          "min": 0.6054281862320732,
-          "max": 0.8267455140570878
+          "min": 0.6054281862320744,
+          "max": 0.826745514057089
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910115,
@@ -3582,7 +3106,7 @@
         "id": 24,
         "name": "San Antonio Spurs",
         "abbreviation": "SA",
-        "expected": 2.100812702562357,
+        "expected": 2.1008127025623624,
         "probabilities": {
           "1": 0.8548387096774194,
           "2": 0.6464646464646465,
@@ -3594,7 +3118,7 @@
         "id": 5,
         "name": "Cleveland Cavaliers",
         "abbreviation": "CLE",
-        "expected": 0.8792919073667844,
+        "expected": 0.8792919073667878,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -3603,7 +3127,7 @@
         }
       },
       "total": {
-        "expected": 2.9801046099291417,
+        "expected": 2.98010460992915,
         "probabilities": {
           "1": 1.0,
           "2": 0.8333333333333334,
@@ -3634,64 +3158,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9180587013711533
+            "probability": 0.9180587013711538
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.7924812907486392
+            "probability": 0.79248129074864
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.8042444035607256
+            "probability": 0.8042444035607266
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7267424700320029
+            "probability": 0.726742470032004
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8838964139361651
+            "probability": 0.8838964139361658
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9160705513708032
+            "probability": 0.9160705513708037
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.8190560823171946
+            "probability": 0.8190560823171955
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.8025560737092804
+            "probability": 0.8025560737092814
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7176397853484561
+            "probability": 0.7176397853484571
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8820279360492463
+            "probability": 0.882027936049247
           }
         ],
         "scenario_range": {
-          "min": 0.7176397853484561,
-          "max": 0.9180587013711533
+          "min": 0.7176397853484571,
+          "max": 0.9180587013711538
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910116,
@@ -3701,7 +3225,7 @@
         "id": 7,
         "name": "Denver Nuggets",
         "abbreviation": "DEN",
-        "expected": 0.6382161854256386,
+        "expected": 0.6382161854256362,
         "probabilities": {
           "1": 0.4625550660792952,
           "2": 0.17721518987341772,
@@ -3713,7 +3237,7 @@
         "id": 22,
         "name": "Portland Trail Blazers",
         "abbreviation": "POR",
-        "expected": 1.4961189543769526,
+        "expected": 1.4961189543769529,
         "probabilities": {
           "1": 0.7380952380952381,
           "2": 0.4728682170542636,
@@ -3722,7 +3246,7 @@
         }
       },
       "total": {
-        "expected": 2.1343351398025914,
+        "expected": 2.134335139802589,
         "probabilities": {
           "1": 0.8582995951417004,
           "2": 0.7241379310344828,
@@ -3753,64 +3277,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.845138571810097
+            "probability": 0.8451385718100968
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6903303791620448
+            "probability": 0.6903303791620444
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.800393663850426
+            "probability": 0.8003936638504258
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6568775931598404
+            "probability": 0.6568775931598402
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8058087119652055
+            "probability": 0.8058087119652053
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8353445093536807
+            "probability": 0.8353445093536804
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.7119360624697703
+            "probability": 0.7119360624697699
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7943547009852814
+            "probability": 0.7943547009852812
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.646493250651311
+            "probability": 0.6464932506513108
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7973332339409471
+            "probability": 0.7973332339409469
           }
         ],
         "scenario_range": {
-          "min": 0.646493250651311,
-          "max": 0.845138571810097
+          "min": 0.6464932506513108,
+          "max": 0.8451385718100968
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910121,
@@ -3820,7 +3344,7 @@
         "id": 5,
         "name": "Cleveland Cavaliers",
         "abbreviation": "CLE",
-        "expected": 0.8030514259777273,
+        "expected": 0.80305142597773,
         "probabilities": {
           "1": 0.5452586206896552,
           "2": 0.27974568574023617,
@@ -3832,7 +3356,7 @@
         "id": 19,
         "name": "Orlando Magic",
         "abbreviation": "ORL",
-        "expected": 1.1713844710563421,
+        "expected": 1.1713844710563426,
         "probabilities": {
           "1": 0.7074829931972789,
           "2": 0.35638297872340424,
@@ -3841,7 +3365,7 @@
         }
       },
       "total": {
-        "expected": 1.9744358970340694,
+        "expected": 1.9744358970340725,
         "probabilities": {
           "1": 0.8582995951417004,
           "2": 0.6108786610878661,
@@ -3872,64 +3396,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8240193382978759
+            "probability": 0.8240193382978762
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.663098974877496
+            "probability": 0.6630989748774967
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7529082576434208
+            "probability": 0.7529082576434212
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6206322459393134
+            "probability": 0.6206322459393139
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7796890011122943
+            "probability": 0.7796890011122947
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.811513740656923
+            "probability": 0.8115137406569235
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.683516116420905
+            "probability": 0.6835161164209056
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7442062939339016
+            "probability": 0.7442062939339019
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6061666045637922
+            "probability": 0.6061666045637928
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7687443428559352
+            "probability": 0.7687443428559357
           }
         ],
         "scenario_range": {
-          "min": 0.6061666045637922,
-          "max": 0.8240193382978759
+          "min": 0.6061666045637928,
+          "max": 0.8240193382978762
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910120,
@@ -3939,7 +3463,7 @@
         "id": 9,
         "name": "Golden State Warriors",
         "abbreviation": "GS",
-        "expected": 1.0249529489790168,
+        "expected": 1.0249529489790103,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -3951,7 +3475,7 @@
         "id": 11,
         "name": "Indiana Pacers",
         "abbreviation": "IND",
-        "expected": 0.858623359303415,
+        "expected": 0.858623359303414,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -3960,7 +3484,7 @@
         }
       },
       "total": {
-        "expected": 1.8835763082824317,
+        "expected": 1.8835763082824244,
         "probabilities": {
           "1": 0.8484848484848485,
           "2": 0.5783132530120482,
@@ -3991,64 +3515,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8103465163879199
+            "probability": 0.8103465163879188
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6456865106417584
+            "probability": 0.6456865106417571
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7035242348955248
+            "probability": 0.703524234895524
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5916037529749494
+            "probability": 0.591603752974948
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7613110598530571
+            "probability": 0.7613110598530559
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7960061945137696
+            "probability": 0.7960061945137684
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.665534965055093
+            "probability": 0.6655349650550915
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6921727554202581
+            "probability": 0.692172755420257
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5731833726117594
+            "probability": 0.5731833726117582
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7485798432712003
+            "probability": 0.748579843271199
           }
         ],
         "scenario_range": {
-          "min": 0.5731833726117594,
-          "max": 0.8103465163879199
+          "min": 0.5731833726117582,
+          "max": 0.8103465163879188
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910119,
@@ -4058,7 +3582,7 @@
         "id": 21,
         "name": "Phoenix Suns",
         "abbreviation": "PHX",
-        "expected": 0.7140488710749763,
+        "expected": 0.7140488710749708,
         "probabilities": {
           "1": 0.4954128440366971,
           "2": 0.23588039867109634,
@@ -4070,7 +3594,7 @@
         "id": 8,
         "name": "Detroit Pistons",
         "abbreviation": "DET",
-        "expected": 0.9373844077065485,
+        "expected": 0.9373844077065512,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.27974568574023617,
@@ -4079,7 +3603,7 @@
         }
       },
       "total": {
-        "expected": 1.651433278781525,
+        "expected": 1.651433278781522,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.5261437908496732,
@@ -4110,64 +3634,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7737933150879663
+            "probability": 0.7737933150879659
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.603840871236258
+            "probability": 0.6038408712362573
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6888303406090004
+            "probability": 0.6888303406090005
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5601212928965911
+            "probability": 0.5601212928965907
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7234807880597572
+            "probability": 0.7234807880597568
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7541684782535708
+            "probability": 0.7541684782535703
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6195214560437693
+            "probability": 0.6195214560437687
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6749762193167206
+            "probability": 0.6749762193167207
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5398833914155468
+            "probability": 0.5398833914155465
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7065424934165697
+            "probability": 0.7065424934165692
           }
         ],
         "scenario_range": {
-          "min": 0.5398833914155468,
-          "max": 0.7737933150879663
+          "min": 0.5398833914155465,
+          "max": 0.7737933150879659
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910118,
@@ -4177,7 +3701,7 @@
         "id": 12,
         "name": "LA Clippers",
         "abbreviation": "LAC",
-        "expected": 1.003312973754155,
+        "expected": 1.0033129737541537,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -4189,7 +3713,7 @@
         "id": 30,
         "name": "Charlotte Hornets",
         "abbreviation": "CHA",
-        "expected": 0.8529382502715545,
+        "expected": 0.8529382502715547,
         "probabilities": {
           "1": 0.6055363321799307,
           "2": 0.27974568574023617,
@@ -4198,7 +3722,7 @@
         }
       },
       "total": {
-        "expected": 1.8562512240257094,
+        "expected": 1.8562512240257085,
         "probabilities": {
           "1": 0.8484848484848485,
           "2": 0.5783132530120482,
@@ -4229,64 +3753,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8063216152295132
+            "probability": 0.8063216152295131
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6408953239912187
+            "probability": 0.6408953239912185
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6997046790932199
+            "probability": 0.6997046790932198
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5872164796931669
+            "probability": 0.5872164796931667
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.756903278016355
+            "probability": 0.7569032780163549
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.791422208108021
+            "probability": 0.7914222081080209
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6603505747331906
+            "probability": 0.6603505747331904
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.687978760202696
+            "probability": 0.6879787602026959
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5684349306698561
+            "probability": 0.5684349306698558
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7437050247496978
+            "probability": 0.7437050247496977
           }
         ],
         "scenario_range": {
-          "min": 0.5684349306698561,
-          "max": 0.8063216152295132
+          "min": 0.5684349306698558,
+          "max": 0.8063216152295131
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910117,
@@ -4296,7 +3820,7 @@
         "id": 27,
         "name": "Washington Wizards",
         "abbreviation": "WSH",
-        "expected": 1.8052498692459342,
+        "expected": 1.8052498692459473,
         "probabilities": {
           "1": 0.8548387096774194,
           "2": 0.6464646464646465,
@@ -4308,7 +3832,7 @@
         "id": 2,
         "name": "Boston Celtics",
         "abbreviation": "BOS",
-        "expected": 1.1092979645103886,
+        "expected": 1.109297964510387,
         "probabilities": {
           "1": 0.6772727272727272,
           "2": 0.35638297872340424,
@@ -4317,7 +3841,7 @@
         }
       },
       "total": {
-        "expected": 2.914547833756323,
+        "expected": 2.9145478337563344,
         "probabilities": {
           "1": 1.0,
           "2": 0.8333333333333334,
@@ -4348,183 +3872,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9141806975623641
+            "probability": 0.9141806975623649
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.7867009202882084
+            "probability": 0.7867009202882096
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.8202085028517001
+            "probability": 0.8202085028517007
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7283874607110887
+            "probability": 0.7283874607110897
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8806095011390243
+            "probability": 0.8806095011390251
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.9118532351161168
+            "probability": 0.9118532351161176
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.8128933367313911
+            "probability": 0.8128933367313922
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.8184189300045668
+            "probability": 0.8184189300045674
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.7203480071322186
+            "probability": 0.7203480071322199
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.8784717251350432
+            "probability": 0.8784717251350442
           }
         ],
         "scenario_range": {
-          "min": 0.7203480071322186,
-          "max": 0.9141806975623641
+          "min": 0.7203480071322199,
+          "max": 0.9141806975623649
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
-    },
-    {
-      "game_id": 401910123,
-      "tip_utc": "2026-12-17T00:30:00+00:00",
-      "broadcast_crew": null,
-      "away": {
-        "id": 24,
-        "name": "San Antonio Spurs",
-        "abbreviation": "SA",
-        "expected": 2.1935363092781506,
-        "probabilities": {
-          "1": 1.0,
-          "2": 0.6464646464646465,
-          "3": 0.42105263157894735,
-          "4": 0.25
-        }
-      },
-      "home": {
-        "id": 28,
-        "name": "Toronto Raptors",
-        "abbreviation": "TOR",
-        "expected": 0.7201045474840468,
-        "probabilities": {
-          "1": 0.5113636363636366,
-          "2": 0.19,
-          "3": 0.04782082324455206,
-          "4": 0.014298892988929892
-        }
-      },
-      "total": {
-        "expected": 2.913640856762197,
-        "probabilities": {
-          "1": 1.0,
-          "2": 0.8333333333333334,
-          "3": 0.680960136013588,
-          "4": 0.48148148148148145,
-          "5": 0.30878736581142013
-        },
-        "distribution": [
-          0.0,
-          0.16666666666666663,
-          0.1523731973197454,
-          0.1994786545321065,
-          0.17269411567006132,
-          0.30878736581142013
-        ]
-      },
-      "broadcast_mention": {
-        "target": "broadcast_phrase_mention",
-        "phrase": "alley-oop",
-        "version": "ARENA-MENTION-RECOVERY-1",
-        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
-        "validation_status": "unvalidated_heuristic",
-        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
-        "status": "experimental_scenarios_only",
-        "probability": null,
-        "booth_status": "No source-documented booth assignment",
-        "scenarios": [
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.9135510490913394
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "national_color_heavy",
-            "probability": 0.7849809274217385
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7836109898535766
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.7141972616845909
-          },
-          {
-            "parameter_set": "arena_freeze",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.8774491937587173
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_neutral_tier1",
-            "probability": 0.9111821804247909
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "national_color_heavy",
-            "probability": 0.8117754883919226
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_extreme_homer",
-            "probability": 0.7812987499621041
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_catchphrase_stylist",
-            "probability": 0.7036087478390953
-          },
-          {
-            "parameter_set": "arena_opening_week",
-            "archetype": "local_balanced_traditional",
-            "probability": 0.8751734125110356
-          }
-        ],
-        "scenario_range": {
-          "min": 0.7036087478390953,
-          "max": 0.9135510490913394
-        },
-        "market_comparison_enabled": false
-      },
-      "model_version": "EXP-008",
-      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
-      "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910122,
@@ -4534,7 +3939,7 @@
         "id": 6,
         "name": "Dallas Mavericks",
         "abbreviation": "DAL",
-        "expected": 0.8172556800666086,
+        "expected": 0.817255680066611,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -4546,7 +3951,7 @@
         "id": 17,
         "name": "Brooklyn Nets",
         "abbreviation": "BKN",
-        "expected": 0.4748041468126747,
+        "expected": 0.47480414681267485,
         "probabilities": {
           "1": 0.4114754098360657,
           "2": 0.07228915662650602,
@@ -4555,7 +3960,7 @@
         }
       },
       "total": {
-        "expected": 1.2920598268792833,
+        "expected": 1.2920598268792858,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -4586,64 +3991,183 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6998646104086768
+            "probability": 0.6998646104086774
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.523708127545423
+            "probability": 0.5237081275454235
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5572608104248497
+            "probability": 0.5572608104248501
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4675726833868815
+            "probability": 0.46757268338688196
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6391816844152161
+            "probability": 0.6391816844152167
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6684639374760493
+            "probability": 0.6684639374760499
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5316784918155877
+            "probability": 0.5316784918155883
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5327515998378956
+            "probability": 0.532751599837896
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.43626809427033186
+            "probability": 0.4362680942703324
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6122523760184221
+            "probability": 0.6122523760184228
           }
         ],
         "scenario_range": {
-          "min": 0.43626809427033186,
-          "max": 0.6998646104086768
+          "min": 0.4362680942703324,
+          "max": 0.6998646104086774
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
+    },
+    {
+      "game_id": 401910123,
+      "tip_utc": "2026-12-17T00:30:00+00:00",
+      "broadcast_crew": null,
+      "away": {
+        "id": 24,
+        "name": "San Antonio Spurs",
+        "abbreviation": "SA",
+        "expected": 2.1935363092781563,
+        "probabilities": {
+          "1": 1.0,
+          "2": 0.6464646464646465,
+          "3": 0.42105263157894735,
+          "4": 0.25
+        }
+      },
+      "home": {
+        "id": 28,
+        "name": "Toronto Raptors",
+        "abbreviation": "TOR",
+        "expected": 0.7201045474840447,
+        "probabilities": {
+          "1": 0.5113636363636366,
+          "2": 0.19,
+          "3": 0.04782082324455206,
+          "4": 0.014298892988929892
+        }
+      },
+      "total": {
+        "expected": 2.913640856762201,
+        "probabilities": {
+          "1": 1.0,
+          "2": 0.8333333333333334,
+          "3": 0.6809601360136679,
+          "4": 0.48148148148148145,
+          "5": 0.30878736589500966
+        },
+        "distribution": [
+          0.0,
+          0.16666666666666663,
+          0.15237319731966548,
+          0.19947865453218644,
+          0.1726941155864718,
+          0.30878736589500966
+        ]
+      },
+      "broadcast_mention": {
+        "target": "broadcast_phrase_mention",
+        "phrase": "alley-oop",
+        "version": "ARENA-MENTION-RECOVERY-1",
+        "assumptions_sha256": "f77c9976ac5801e85895150c78482104e0446bd4e49ec3367001cf0b50b1215e",
+        "validation_status": "unvalidated_heuristic",
+        "note": "Experimental Arena assumptions, not calibrated broadcast probabilities. The scenario range is sensitivity to booth/parameter choices, not a confidence interval. A made alley-oop is not the same outcome as an announcer saying alley-oop.",
+        "status": "experimental_scenarios_only",
+        "probability": null,
+        "booth_status": "No source-documented booth assignment",
+        "scenarios": [
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "national_neutral_tier1",
+            "probability": 0.9135510490913397
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "national_color_heavy",
+            "probability": 0.7849809274217388
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_extreme_homer",
+            "probability": 0.7836109898535766
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_catchphrase_stylist",
+            "probability": 0.7141972616845911
+          },
+          {
+            "parameter_set": "arena_freeze",
+            "archetype": "local_balanced_traditional",
+            "probability": 0.8774491937587177
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "national_neutral_tier1",
+            "probability": 0.9111821804247912
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "national_color_heavy",
+            "probability": 0.811775488391923
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_extreme_homer",
+            "probability": 0.7812987499621042
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_catchphrase_stylist",
+            "probability": 0.7036087478390955
+          },
+          {
+            "parameter_set": "arena_opening_week",
+            "archetype": "local_balanced_traditional",
+            "probability": 0.8751734125110359
+          }
+        ],
+        "scenario_range": {
+          "min": 0.7036087478390955,
+          "max": 0.9135510490913397
+        },
+        "market_comparison_enabled": false
+      },
+      "model_version": "EXP-008",
+      "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
+      "training_cutoff_date": "2026-12-08",
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910127,
@@ -4653,7 +4177,7 @@
         "id": 23,
         "name": "Sacramento Kings",
         "abbreviation": "SAC",
-        "expected": 0.40963342437672584,
+        "expected": 0.40963342437672573,
         "probabilities": {
           "1": 0.3333333333333333,
           "2": 0.07228915662650602,
@@ -4665,7 +4189,7 @@
         "id": 25,
         "name": "Oklahoma City Thunder",
         "abbreviation": "OKC",
-        "expected": 1.0197154561766426,
+        "expected": 1.0197154561766495,
         "probabilities": {
           "1": 0.6570915619389589,
           "2": 0.3098106712564544,
@@ -4674,7 +4198,7 @@
         }
       },
       "total": {
-        "expected": 1.4293488805533685,
+        "expected": 1.4293488805533752,
         "probabilities": {
           "1": 0.766016713091922,
           "2": 0.4478203434610304,
@@ -4705,64 +4229,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.732279358826688
+            "probability": 0.7322793588266895
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5592505120349132
+            "probability": 0.5592505120349146
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.675171623230259
+            "probability": 0.6751716232302609
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5281624711033888
+            "probability": 0.5281624711033903
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6818360711095195
+            "probability": 0.681836071109521
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7061713034569277
+            "probability": 0.7061713034569295
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5696303825350331
+            "probability": 0.5696303825350347
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6587648385702107
+            "probability": 0.6587648385702127
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5061097341920691
+            "probability": 0.5061097341920706
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6599230436614729
+            "probability": 0.6599230436614747
           }
         ],
         "scenario_range": {
-          "min": 0.5061097341920691,
-          "max": 0.732279358826688
+          "min": 0.5061097341920706,
+          "max": 0.7322793588266895
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910126,
@@ -4772,7 +4296,7 @@
         "id": 18,
         "name": "New York Knicks",
         "abbreviation": "NY",
-        "expected": 0.5273828431458388,
+        "expected": 0.5273828431458389,
         "probabilities": {
           "1": 0.4114754098360657,
           "2": 0.13215859030837004,
@@ -4784,7 +4308,7 @@
         "id": 3,
         "name": "New Orleans Pelicans",
         "abbreviation": "NO",
-        "expected": 0.8226663087876436,
+        "expected": 0.8226663087876496,
         "probabilities": {
           "1": 0.5452586206896552,
           "2": 0.27974568574023617,
@@ -4793,7 +4317,7 @@
         }
       },
       "total": {
-        "expected": 1.3500491519334825,
+        "expected": 1.3500491519334885,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -4824,64 +4348,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7145810271114026
+            "probability": 0.7145810271114039
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5401144125470452
+            "probability": 0.5401144125470466
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6326761419571678
+            "probability": 0.6326761419571696
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5017429052806888
+            "probability": 0.5017429052806903
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6604864711117064
+            "probability": 0.660486471111708
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6856000008068317
+            "probability": 0.6856000008068333
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5488450045624689
+            "probability": 0.5488450045624707
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6131770872918487
+            "probability": 0.6131770872918508
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4761353992522669
+            "probability": 0.47613539925226867
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6360431597194922
+            "probability": 0.6360431597194939
           }
         ],
         "scenario_range": {
-          "min": 0.4761353992522669,
-          "max": 0.7145810271114026
+          "min": 0.47613539925226867,
+          "max": 0.7145810271114039
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910125,
@@ -4891,7 +4415,7 @@
         "id": 14,
         "name": "Miami Heat",
         "abbreviation": "MIA",
-        "expected": 0.602215425320324,
+        "expected": 0.6022154253203243,
         "probabilities": {
           "1": 0.4625550660792952,
           "2": 0.15625,
@@ -4903,7 +4427,7 @@
         "id": 29,
         "name": "Memphis Grizzlies",
         "abbreviation": "MEM",
-        "expected": 0.567144148707187,
+        "expected": 0.567144148707186,
         "probabilities": {
           "1": 0.4368029739776952,
           "2": 0.15513126491646778,
@@ -4912,7 +4436,7 @@
         }
       },
       "total": {
-        "expected": 1.169359574027511,
+        "expected": 1.1693595740275105,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.3869209809264305,
@@ -4943,64 +4467,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6708447299454368
+            "probability": 0.6708447299454365
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.4952584142254872
+            "probability": 0.4952584142254869
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.5566094854694289
+            "probability": 0.5566094854694287
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4498972464376133
+            "probability": 0.4498972464376131
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.611299776651262
+            "probability": 0.6112997766512618
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6344330155896566
+            "probability": 0.6344330155896565
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.4990158695056841
+            "probability": 0.499015869505684
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5306240053497167
+            "probability": 0.5306240053497162
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.41783366939384736
+            "probability": 0.41783366939384703
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.5806669971953424
+            "probability": 0.5806669971953422
           }
         ],
         "scenario_range": {
-          "min": 0.41783366939384736,
-          "max": 0.6708447299454368
+          "min": 0.41783366939384703,
+          "max": 0.6708447299454365
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910124,
@@ -5010,7 +4534,7 @@
         "id": 26,
         "name": "Utah Jazz",
         "abbreviation": "UTAH",
-        "expected": 1.0678400486346973,
+        "expected": 1.0678400486346966,
         "probabilities": {
           "1": 0.6772727272727272,
           "2": 0.3098106712564544,
@@ -5022,7 +4546,7 @@
         "id": 4,
         "name": "Chicago Bulls",
         "abbreviation": "CHI",
-        "expected": 0.4939577363410567,
+        "expected": 0.4939577363410563,
         "probabilities": {
           "1": 0.4114754098360657,
           "2": 0.12142857142857143,
@@ -5031,7 +4555,7 @@
         }
       },
       "total": {
-        "expected": 1.561797784975754,
+        "expected": 1.561797784975753,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.4979757085020243,
@@ -5062,64 +4586,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7559047488888792
+            "probability": 0.755904748888879
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5825519546913998
+            "probability": 0.5825519546913995
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6029016731267665
+            "probability": 0.6029016731267662
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.518564719351903
+            "probability": 0.5185647193519027
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6980776169024122
+            "probability": 0.6980776169024121
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7335944862923529
+            "probability": 0.7335944862923526
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5974442339052638
+            "probability": 0.5974442339052637
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.583907109929191
+            "probability": 0.5839071099291908
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4918114756484594
+            "probability": 0.4918114756484593
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6784117348821579
+            "probability": 0.6784117348821577
           }
         ],
         "scenario_range": {
-          "min": 0.4918114756484594,
-          "max": 0.7559047488888792
+          "min": 0.4918114756484593,
+          "max": 0.755904748888879
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910128,
@@ -5129,7 +4653,7 @@
         "id": 15,
         "name": "Milwaukee Bucks",
         "abbreviation": "MIL",
-        "expected": 0.9875484963989636,
+        "expected": 0.9875484963989646,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.3098106712564544,
@@ -5141,7 +4665,7 @@
         "id": 10,
         "name": "Houston Rockets",
         "abbreviation": "HOU",
-        "expected": 0.8579676797177216,
+        "expected": 0.8579676797177223,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.27974568574023617,
@@ -5150,7 +4674,7 @@
         }
       },
       "total": {
-        "expected": 1.8455161761166852,
+        "expected": 1.845516176116687,
         "probabilities": {
           "1": 0.848,
           "2": 0.5641025641025641,
@@ -5181,64 +4705,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8047412144224675
+            "probability": 0.8047412144224677
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6390464843260937
+            "probability": 0.6390464843260939
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6992305325889427
+            "probability": 0.6992305325889431
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5858712055109692
+            "probability": 0.5858712055109694
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7552660608376007
+            "probability": 0.755266060837601
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7896201616200444
+            "probability": 0.7896201616200448
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6583266381677314
+            "probability": 0.6583266381677317
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6874003485786326
+            "probability": 0.687400348578633
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5670222526918085
+            "probability": 0.5670222526918087
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7418901288179642
+            "probability": 0.7418901288179646
           }
         ],
         "scenario_range": {
-          "min": 0.5670222526918085,
-          "max": 0.8047412144224675
+          "min": 0.5670222526918087,
+          "max": 0.8047412144224677
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910129,
@@ -5248,7 +4772,7 @@
         "id": 13,
         "name": "Los Angeles Lakers",
         "abbreviation": "LAL",
-        "expected": 0.951294599040294,
+        "expected": 0.9512945990402971,
         "probabilities": {
           "1": 0.6430594900849856,
           "2": 0.3098106712564544,
@@ -5260,7 +4784,7 @@
         "id": 16,
         "name": "Minnesota Timberwolves",
         "abbreviation": "MIN",
-        "expected": 0.8216767831082489,
+        "expected": 0.8216767831082473,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -5269,7 +4793,7 @@
         }
       },
       "total": {
-        "expected": 1.7729713821485429,
+        "expected": 1.7729713821485444,
         "probabilities": {
           "1": 0.8128491620111732,
           "2": 0.5261437908496732,
@@ -5300,12 +4824,12 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7934712770553521
+            "probability": 0.7934712770553524
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.6257880140701508
+            "probability": 0.625788014070151
           },
           {
             "parameter_set": "arena_freeze",
@@ -5315,49 +4839,49 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5727791277106585
+            "probability": 0.5727791277106586
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.742725984384707
+            "probability": 0.7427259843847072
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7767514698057337
+            "probability": 0.7767514698057341
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.6439794850364735
+            "probability": 0.6439794850364738
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.6726723035273604
+            "probability": 0.6726723035273603
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.5527099409371313
+            "probability": 0.5527099409371314
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7280024785598036
+            "probability": 0.7280024785598038
           }
         ],
         "scenario_range": {
-          "min": 0.5527099409371313,
-          "max": 0.7934712770553521
+          "min": 0.5527099409371314,
+          "max": 0.7934712770553524
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910131,
@@ -5367,7 +4891,7 @@
         "id": 6,
         "name": "Dallas Mavericks",
         "abbreviation": "DAL",
-        "expected": 0.8475193970468439,
+        "expected": 0.8475193970468462,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -5379,7 +4903,7 @@
         "id": 20,
         "name": "Philadelphia 76ers",
         "abbreviation": "PHI",
-        "expected": 0.4751888461161873,
+        "expected": 0.47518884611618695,
         "probabilities": {
           "1": 0.39303482587064675,
           "2": 0.1169811320754717,
@@ -5388,7 +4912,7 @@
         }
       },
       "total": {
-        "expected": 1.322708243163031,
+        "expected": 1.3227082431630333,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -5419,64 +4943,64 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7068216598977164
+            "probability": 0.7068216598977168
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5307750743142172
+            "probability": 0.5307750743142177
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.562327726604179
+            "probability": 0.5623277266041793
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.47350577691936435
+            "probability": 0.4735057769193648
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6463725515847552
+            "probability": 0.6463725515847557
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6765912959181146
+            "probability": 0.6765912959181151
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.5396502418173444
+            "probability": 0.539650241817345
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5384729119117625
+            "probability": 0.5384729119117628
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.44272481940305985
+            "probability": 0.4427248194030603
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.620361990014873
+            "probability": 0.6203619900148736
           }
         ],
         "scenario_range": {
-          "min": 0.44272481940305985,
-          "max": 0.7068216598977164
+          "min": 0.4427248194030603,
+          "max": 0.7068216598977168
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910130,
@@ -5498,7 +5022,7 @@
         "id": 11,
         "name": "Indiana Pacers",
         "abbreviation": "IND",
-        "expected": 0.82433374660439,
+        "expected": 0.8243337466043893,
         "probabilities": {
           "1": 0.5751633986928104,
           "2": 0.27974568574023617,
@@ -5507,7 +5031,7 @@
         }
       },
       "total": {
-        "expected": 2.1161129991413694,
+        "expected": 2.1161129991413685,
         "probabilities": {
           "1": 0.8582995951417004,
           "2": 0.7241379310344828,
@@ -5548,22 +5072,22 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.7234713750809556
+            "probability": 0.7234713750809554
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.623072752652323
+            "probability": 0.6230727526523229
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7946190539773821
+            "probability": 0.794619053977382
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.8309099487938969
+            "probability": 0.8309099487938968
           },
           {
             "parameter_set": "arena_opening_week",
@@ -5573,21 +5097,21 @@
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.7146232186211117
+            "probability": 0.7146232186211114
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.6067373292409004
+            "probability": 0.6067373292409003
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.7852964026099742
+            "probability": 0.785296402609974
           }
         ],
         "scenario_range": {
-          "min": 0.6067373292409004,
+          "min": 0.6067373292409003,
           "max": 0.8411610189157271
         },
         "market_comparison_enabled": false
@@ -5595,7 +5119,7 @@
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     },
     {
       "game_id": 401910132,
@@ -5605,7 +5129,7 @@
         "id": 1,
         "name": "Atlanta Hawks",
         "abbreviation": "ATL",
-        "expected": 0.6745932789799503,
+        "expected": 0.67459327897995,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.19,
@@ -5617,7 +5141,7 @@
         "id": 7,
         "name": "Denver Nuggets",
         "abbreviation": "DEN",
-        "expected": 0.659540701286691,
+        "expected": 0.6595407012866886,
         "probabilities": {
           "1": 0.4943089430894312,
           "2": 0.17721518987341772,
@@ -5626,7 +5150,7 @@
         }
       },
       "total": {
-        "expected": 1.3341339802666412,
+        "expected": 1.3341339802666385,
         "probabilities": {
           "1": 0.7119341563786008,
           "2": 0.4478203434610304,
@@ -5657,67 +5181,67 @@
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_neutral_tier1",
-            "probability": 0.7102824674203426
+            "probability": 0.7102824674203421
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "national_color_heavy",
-            "probability": 0.5350558312604397
+            "probability": 0.5350558312604391
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_extreme_homer",
-            "probability": 0.6007277791437755
+            "probability": 0.6007277791437746
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.48810698417982423
+            "probability": 0.4881069841798237
           },
           {
             "parameter_set": "arena_freeze",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6532322705918763
+            "probability": 0.6532322705918757
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_neutral_tier1",
-            "probability": 0.6806071046924707
+            "probability": 0.68060710469247
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "national_color_heavy",
-            "probability": 0.543765375002576
+            "probability": 0.5437653750025755
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_extreme_homer",
-            "probability": 0.5792325435243267
+            "probability": 0.5792325435243257
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_catchphrase_stylist",
-            "probability": 0.4600861000390867
+            "probability": 0.4600861000390861
           },
           {
             "parameter_set": "arena_opening_week",
             "archetype": "local_balanced_traditional",
-            "probability": 0.6279755042048398
+            "probability": 0.6279755042048392
           }
         ],
         "scenario_range": {
-          "min": 0.4600861000390867,
-          "max": 0.7102824674203426
+          "min": 0.4600861000390861,
+          "max": 0.7102824674203421
         },
         "market_comparison_enabled": false
       },
       "model_version": "EXP-008",
       "model_spec_sha256": "ee43e9bce55df9c8d1ee58d6bc9e85c3594b78fbe29316372dc87c5e3959778c",
       "training_cutoff_date": "2026-12-08",
-      "generated_at": "2026-12-11T02:32:14.415714+00:00"
+      "generated_at": "2026-12-11T03:33:22.340085+00:00"
     }
   ],
-  "next_scheduled_tip_utc": "2026-12-11 03:00:00+00:00",
+  "next_scheduled_tip_utc": "2026-12-12 01:00:00+00:00",
   "distribution_note": "Thresholds use prior-season out-of-fold isotonic calibration on a zero-truncated Poisson hurdle distribution. Team counts are convolved assuming independence; calibrated probabilities do not alter the validated expected count.",
   "broadcast_mention_status": "Experimental Arena conversion restored; not calibrated to broadcast outcomes. Unknown booths show sensitivity scenarios only. No Kalshi quotes are collected or published."
 }
